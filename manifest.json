@@ -6,9 +6,9 @@
   "source": "MaxMind GeoLite2 City",
   "license": "GeoLite End User License Agreement",
   "attribution": "This product includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com.",
-  "updated_at": "2026-12-08T14:37:46Z",
+  "updated_at": "2026-12-11T19:46:48Z",
   "download_url": "https://raw.githubusercontent.com/BimBeau/bimbeau-geoip-database/main/dist/GeoLite2-City.mmdb.gz",
-  "sha256": "3ef57ab8925c14abfa334a25e9fcb24a4f8d6b5f75cb4023011774223bc5542a",
-  "size": 26420266,
+  "sha256": "5616932bf6dd3eed5683fb914bfe48b0c15e8e571ea0561e4c6bab155180465b",
+  "size": 26423190,
   "status": "ready"
 }
